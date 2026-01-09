@@ -1,0 +1,91 @@
+{
+  "kems": [
+    {
+      "algorithm": "Kyber512",
+      "sizes": {
+        "public_key_bytes": 800,
+        "ciphertext_bytes": 768,
+        "shared_secret_bytes": 32
+      },
+      "keygen": {
+        "n": 50,
+        "mean_ms": 0.048022,
+        "median_ms": 0.03755,
+        "p95_ms": 0.0929,
+        "stdev_ms": 0.02809808740822051
+      },
+      "encap": {
+        "n": 50,
+        "mean_ms": 0.074546,
+        "median_ms": 0.08005,
+        "p95_ms": 0.092,
+        "stdev_ms": 0.014348814724568715
+      },
+      "decap": {
+        "n": 50,
+        "mean_ms": 0.08098000000000001,
+        "median_ms": 0.08015,
+        "p95_ms": 0.0838,
+        "stdev_ms": 0.0057351198766895884
+      }
+    },
+    {
+      "algorithm": "Kyber768",
+      "sizes": {
+        "public_key_bytes": 1184,
+        "ciphertext_bytes": 1088,
+        "shared_secret_bytes": 32
+      },
+      "keygen": {
+        "n": 50,
+        "mean_ms": 0.063512,
+        "median_ms": 0.06935,
+        "p95_ms": 0.1078,
+        "stdev_ms": 0.032298579783018325
+      },
+      "encap": {
+        "n": 50,
+        "mean_ms": 0.105836,
+        "median_ms": 0.07644999999999999,
+        "p95_ms": 0.1652,
+        "stdev_ms": 0.06405491319172948
+      },
+      "decap": {
+        "n": 50,
+        "mean_ms": 0.122664,
+        "median_ms": 0.1217,
+        "p95_ms": 0.1252,
+        "stdev_ms": 0.004077585560107842
+      }
+    },
+    {
+      "algorithm": "Kyber1024",
+      "sizes": {
+        "public_key_bytes": 1568,
+        "ciphertext_bytes": 1568,
+        "shared_secret_bytes": 32
+      },
+      "keygen": {
+        "n": 50,
+        "mean_ms": 0.060708000000000005,
+        "median_ms": 0.052500000000000005,
+        "p95_ms": 0.0845,
+        "stdev_ms": 0.01775551565007336
+      },
+      "encap": {
+        "n": 50,
+        "mean_ms": 0.138708,
+        "median_ms": 0.1127,
+        "p95_ms": 0.124,
+        "stdev_ms": 0.16188497130987792
+      },
+      "decap": {
+        "n": 50,
+        "mean_ms": 0.309008,
+        "median_ms": 0.30215000000000003,
+        "p95_ms": 0.4396,
+        "stdev_ms": 0.1122543216807264
+      }
+    }
+  ]
+}

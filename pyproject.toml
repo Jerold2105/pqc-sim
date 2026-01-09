@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqcsim"
+version = "0.1.0"
+description = "Post-Quantum Cryptography Benchmark Simulator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "typer>=0.12",
+  "rich>=13.7",
+  "pydantic>=2.6",
+  "cryptography>=42.0",
+  "matplotlib>=3.8",
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.27",
+  "liboqs-python>=0.14.1"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+pqcsim = "pqcsim.cli:app"
